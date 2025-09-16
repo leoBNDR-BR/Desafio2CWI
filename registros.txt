@@ -1,0 +1,11 @@
+1. Programa que escreve 'Olá mundo JS'
+
+[] Saída de Dados
+[] Entrada de dados
+    - Terminal
+    - Ler arquivo
+[] Variáveis
+    -var/let/const
+
+2. Ler dois números e apresentar a soma
+
